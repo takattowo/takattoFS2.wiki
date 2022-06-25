@@ -1,4 +1,4 @@
-So in context, I have made a brand new tweak called **Camera Tweak**, available in the 2.9.2.0 version and fork! This tweak enables you to have a more freestyle-style camera! I made this guide for everyone to understand its stuff and to know what to do.
+So in context, I have made a brand new tweak called **Camera Tweak**, available in the 2.9.2.0 version and fork! This tweak enables you to have a more freestyle-style camera! I made this guide for everyone to understand its stuff and to know what to do. It was really challenging to code this function but I did it!
 
 # General settings
 We will have three general settings to config: **Speed velocity**, **Look at velocity** and **Replay FOV**.
