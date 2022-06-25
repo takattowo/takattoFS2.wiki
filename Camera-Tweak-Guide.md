@@ -6,14 +6,14 @@ We will have three general settings to config: **Speed velocity**, **Look at vel
 ## 🐈‍⬛ Speed velocity
 Speed velocity is camera moving speed from A to B. Default value is `4` 
 
-In the picture bellow, the value is `2`
+In the picture below, the value is `2`
 
 [[https://user-images.githubusercontent.com/63276803/175758317-c6719c48-5006-4822-962c-2eac7635b88a.gif|width=400px]]
 
 ## 🐈‍⬛ Look at velocity
 Look at velocity is camera rotation speed. Default value is `4` 
 
-In the picture bellow, the value is `2`
+In the picture below, the value is `2`
 
 [[https://user-images.githubusercontent.com/63276803/175758750-8a79a0a2-0204-434d-8790-8f1d6ef5a4ef.gif|width=400px]]
 
@@ -41,6 +41,12 @@ In-game images<br>
 ## 🐈‍⬛ PosX, PosY, PosZ
 Pos is position. These parameters will decide the position of the camera. Keep in mind they are not static values and may change based on the specific camera behaviors.
 
+## 🐈‍⬛ Ignore ball tracking
+By default, the camera will try to look at the ball when it is in the air and/or has reached the programmed height. Enabling this field will ignore the ball tracking.
+
+In the picture below, the field is `Enabled`, you can see the camera no longer moving up.
+
+[[https://user-images.githubusercontent.com/63276803/175765407-0e3b9ce9-22a5-42df-95d3-8afdc2d6afce.gif|width=400px]]
 
 <hr>
 
