@@ -19,3 +19,9 @@ In the picture bellow, the value is `2`
 
 ### 🐈‍⬛ Replay FOV
 Replay FOV is Field of View of highlight made during game (not FOV in a replay file). Default value is `0.5` 
+
+## Camera specific settings
+In this field, we will work with the camera parameters designed for each camera.
+
+### 🐈‍⬛ Camera override
+This function will replace one camera to another. For example, you want the **High angle view** to work the same as **Basic camera view**, you select `High angle view` and choose the `Basic camera view` in the **Override camera** field.
