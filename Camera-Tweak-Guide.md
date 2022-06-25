@@ -29,8 +29,22 @@ This function will replace one camera with another. For example, if you want the
 ## 🐈‍⬛ FOV
 FOV is field of view. Basically, the bigger the field of view, the more space, superangular and distorted the image is. Default value is `0.5` 
 
-In the picture bellow, left has the value `0.1` and right has the value `1.5`
+Lower FOV (Left) vs Higher FOV (Right)
 
+[[https://media.discordapp.net/attachments/846028536912543776/990154437416869998/50fov.jpg|width=400px]] [[https://media.discordapp.net/attachments/846028536912543776/990154437664329768/90fov.jpg|width=400px]]
+
+In-game images<br>
+`0.5` (default) vs `0.7` vs `1.5`
+
+[[https://media.discordapp.net/attachments/846028536912543776/990154916335067177/unknown.png|width=400px]] [[https://media.discordapp.net/attachments/846028536912543776/990154933493981194/unknown.png|width=400px]] [[https://media.discordapp.net/attachments/846028536912543776/990154999919161384/unknown.png|width=400px]]
 
 ## 🐈‍⬛ PosX, PosY, PosZ
 Pos is position. These parameters will decide the position of the camera. Keep in mind they are not static values and may change based on the specific camera behaviors.
+
+
+<hr>
+
+
+# Bruh what are these symbols????? [[https://media.discordapp.net/attachments/846028536912543776/990161100291059792/unknown.png|width=200px]]
+I made this in paint<br>
+[[https://media.discordapp.net/attachments/846028536912543776/990163254783397938/what.png|width=400px]]
