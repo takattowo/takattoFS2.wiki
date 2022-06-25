@@ -33,8 +33,8 @@ FOV is field of view. Basically, the bigger the field of view, the more space, s
 
 In the pictures below, the value are`0.7` and `1.5`
 
-[[https://user-images.githubusercontent.com/63276803/175765560-7932eebd-4023-4c5a-b504-1b1215c0cbda.png|width=422px]] 
-[[https://user-images.githubusercontent.com/63276803/175765583-0693c42a-476d-4515-91bf-e8b596d2e1b6.png|width=422px]]
+[[https://user-images.githubusercontent.com/63276803/175765560-7932eebd-4023-4c5a-b504-1b1215c0cbda.png|width=433px]] 
+[[https://user-images.githubusercontent.com/63276803/175765583-0693c42a-476d-4515-91bf-e8b596d2e1b6.png|width=433px]]
 
 ## 🐈‍⬛ PosX, PosY, PosZ
 Pos is position. These parameters will decide the position of the camera. Keep in mind they are not static values and may change based on the specific camera behaviors.
