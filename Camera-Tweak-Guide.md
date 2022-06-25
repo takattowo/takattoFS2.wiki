@@ -31,5 +31,6 @@ FOV is Field of View. Basically, the bigger the field of view, the more space, s
 
 In the picture bellow, left has the value `0.1` and right has the value `1.5`
 
-## Camera specific settings
-In this field, we will work with the camera parameters designed for each camera.
+
+## 🐈‍⬛ aa
+Faa
