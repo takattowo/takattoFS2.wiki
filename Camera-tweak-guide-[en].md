@@ -17,4 +17,5 @@ In the picture bellow, the value is `2`
 
 [[https://user-images.githubusercontent.com/63276803/175758750-8a79a0a2-0204-434d-8790-8f1d6ef5a4ef.gif|width=400px]]
 
----
+### 🐈‍⬛ Replay FOV
+Replay FOV is Field of View of highlight made during game (not FOV in a replay file). Default value is `0.5` 
