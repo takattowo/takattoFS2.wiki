@@ -4,7 +4,6 @@ So in context, I have made a brand new tweak called **Camera Tweak**, available 
 We will have three general settings to config: **Speed velocity**, **Look at velocity** and **Replay FOV**.
 
 ### Speed velocity
-Speed velocity is camera moving speed from A to B.
-Default value: 4
+Speed velocity is camera moving speed from A to B. Default value: `4`
 
 [[https://user-images.githubusercontent.com/63276803/175758317-c6719c48-5006-4822-962c-2eac7635b88a.gif|width=400px]]
