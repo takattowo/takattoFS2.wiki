@@ -36,7 +36,9 @@ Lower FOV (Left) vs Higher FOV (Right)
 In-game images<br>
 `0.5` (default) vs `0.7` vs `1.5`
 
-[[https://media.discordapp.net/attachments/846028536912543776/990154916335067177/unknown.png|width=266px]] [[https://media.discordapp.net/attachments/846028536912543776/990154933493981194/unknown.png|width=266px]] [[https://media.discordapp.net/attachments/846028536912543776/990154999919161384/unknown.png|width=266px]]
+[[https://user-images.githubusercontent.com/63276803/175765571-194fbba8-d822-4a44-8552-e160b107e03f.png|width=266px]] 
+[[https://user-images.githubusercontent.com/63276803/175765560-7932eebd-4023-4c5a-b504-1b1215c0cbda.png|width=266px]] 
+[[https://user-images.githubusercontent.com/63276803/175765583-0693c42a-476d-4515-91bf-e8b596d2e1b6.png|width=266px]]
 
 ## 🐈‍⬛ PosX, PosY, PosZ
 Pos is position. These parameters will decide the position of the camera. Keep in mind they are not static values and may change based on the specific camera behaviors.
