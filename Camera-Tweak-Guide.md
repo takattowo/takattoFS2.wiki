@@ -1,17 +1,17 @@
-So in context, I have made a brand new tweak called **Camera Tweak**, available in the 2.9.2.0 version and fork! This tweak enables you to have a more freestyle-style camera! I made this guide for everyone to understand its stuff and to know what to do. It was really challenging to code this function but I did it!
+So in context, I have made a brand new tweak called **Camera Tweak**, available in the 2.9.2.0 version and fork! This tweak enables you to have a more freestyle-style camera! I made this guide for everyone to understand its contents and to know what to do. It was really challenging to code this function, but I did it. It was really fun in the process. 
 
 # General settings
 We will have three general settings to config: **Speed velocity**, **Look at velocity** and **Replay FOV**. This setting is global and will affect all camera settings.
 
-## 🐈‍⬛ Speed velocity
-Speed velocity is camera moving speed from A to B. Default value is `4` 
+## 🐈‍⬛ Move velocity
+Move velocity is camera moving speed from A to B. The lower the move velocity, the smoother the camera will move. Default value is `4` 
 
 In the picture below, the value is `2`
 
 [[https://user-images.githubusercontent.com/63276803/175758317-c6719c48-5006-4822-962c-2eac7635b88a.gif|width=400px]]
 
-## 🐈‍⬛ Look at velocity
-Look at velocity is camera rotation speed. Default value is `4` 
+## 🐈‍⬛ Look velocity
+Look velocity is camera rotation speed. It functions like **Move Velocity**. Default value is `4` 
 
 In the picture below, the value is `2`
 
@@ -31,17 +31,15 @@ It is useful when you want to have multiple same cameras but each of them has di
 ## 🐈‍⬛ FOV
 FOV is field of view. Basically, the bigger the field of view, the more space, superangular and distorted the image is. Default value is `0.5` 
 
-Lower FOV (Left) vs Higher FOV (Right)
+In the pictures below, the value are`0.7` and `1.5`
 
-[[https://media.discordapp.net/attachments/846028536912543776/990154437416869998/50fov.jpg|width=400px]] [[https://media.discordapp.net/attachments/846028536912543776/990154437664329768/90fov.jpg|width=400px]]
-
-In the picture below, the value is `0.5` vs `0.7` vs `1.5`
-
-[[https://user-images.githubusercontent.com/63276803/175765571-194fbba8-d822-4a44-8552-e160b107e03f.png|width=266px]] 
-[[https://user-images.githubusercontent.com/63276803/175765560-7932eebd-4023-4c5a-b504-1b1215c0cbda.png|width=266px]] 
-[[https://user-images.githubusercontent.com/63276803/175765583-0693c42a-476d-4515-91bf-e8b596d2e1b6.png|width=266px]]
+[[https://user-images.githubusercontent.com/63276803/175765560-7932eebd-4023-4c5a-b504-1b1215c0cbda.png|width=399px]] 
+[[https://user-images.githubusercontent.com/63276803/175765583-0693c42a-476d-4515-91bf-e8b596d2e1b6.png|width=399px]]
 
 ## 🐈‍⬛ PosX, PosY, PosZ
+Pos is position. These parameters will decide the position of the camera. Keep in mind they are not static values and may change based on the specific camera behaviors.
+
+## 🐈‍⬛ LookX, LookY, LookZ
 Pos is position. These parameters will decide the position of the camera. Keep in mind they are not static values and may change based on the specific camera behaviors.
 
 ## 🐈‍⬛ Ignore ball tracking
@@ -51,9 +49,10 @@ In the picture below, the field is `Enabled`, you can see the camera no longer m
 
 [[https://user-images.githubusercontent.com/63276803/175765407-0e3b9ce9-22a5-42df-95d3-8afdc2d6afce.gif|width=400px]]
 
-<hr>
+## 🐈‍⬛🚫 Absolutely value (not recommended)
+This field will make all parameters become constants. This means all the properties of the cameras will no longer change. It's like you watching something through a security camera that observes a road for example, it only points to that road forever.
 
+Unless you know how to configure it properly, do not enable this field.
 
-# Bruh what are these symbols????? [[https://media.discordapp.net/attachments/846028536912543776/990161100291059792/unknown.png|width=200px]]
-I made this in paint<br>
-[[https://media.discordapp.net/attachments/846028536912543776/990163254783397938/what.png|width=400px]]
+## 🐈‍⬛🚫 Advanced script (not recommended)
+This field allows you to have a custom script for the camera. This is high-level programming stuff and I do not recommend you putting anything there. A single error could cause the game to be unable to load or make the game pitch black. I will write a scripting tutorial in the future.
