@@ -24,7 +24,9 @@ Replay FOV is field of view of highlights made during game (not FOV in a replay 
 In this field, we will work with the camera parameters designed for each camera.
 
 ## 🐈‍⬛ Camera override
-This function will replace one camera with another. For example, if you want the **High angle view** to work the same as the **Basic camera view**, you select the `High angle view` and choose the `Basic camera view` in the **Override camera** field. Then it will ask you if you want to reset the settings. It is recommended to `Yes` as it will bring the **Basic camera view** settings to **High angle view**. Not doing so will apply your current **High angle view** parameters and may result in a weird in-game camera.
+This function will replace one camera with another. For example, if you want the **High angle view** to work the same as the **Basic camera view**, you select the `High angle view` and choose the `Basic camera view` in the **Override camera** field. Then it will ask you if you want to reset the settings. It is recommended to `Yes` as it will bring the default **Basic camera view** settings to **High angle view**. Not doing so will apply your current **High angle view** parameters and may result in a weird in-game camera.
+
+It is useful when you want to have multiple same cameras but each of them has different parameters for different use cases.
 
 ## 🐈‍⬛ FOV
 FOV is field of view. Basically, the bigger the field of view, the more space, superangular and distorted the image is. Default value is `0.5` 
