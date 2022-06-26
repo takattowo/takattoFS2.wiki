@@ -43,7 +43,7 @@ Pos is position. These parameters will decide the position of the camera. Keep i
 Pos is position. These parameters will decide the position of the camera. Keep in mind they are not static values and may change based on the specific camera behaviors.
 
 ## 🐈‍⬛ Ignore ball tracking
-By default, the camera will try to look at the ball when it is in the air and/or has reached the programmed height. Enabling this field will ignore the ball tracking.
+By default, the camera will try to look at the ball when it is in the air and/or has reached the programmed height. Enabling this field will disable the said behavior.
 
 In the picture below, the field is `Enabled`, you can see the camera no longer moving up.
 
