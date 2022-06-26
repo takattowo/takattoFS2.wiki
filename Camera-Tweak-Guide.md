@@ -31,16 +31,39 @@ It is useful when you want to have multiple same cameras but each of them has di
 ## 🐈‍⬛ FOV
 FOV is field of view. Basically, the bigger the field of view, the more space, superangular and distorted the image is. Default value is `0.5` 
 
-In the pictures below, the value are`0.7` and `1.5`
+In the pictures below, the value are `0.7` and `1.5`
 
 [[https://user-images.githubusercontent.com/63276803/175765560-7932eebd-4023-4c5a-b504-1b1215c0cbda.png|width=433px]] 
 [[https://user-images.githubusercontent.com/63276803/175765583-0693c42a-476d-4515-91bf-e8b596d2e1b6.png|width=433px]]
 
 ## 🐈‍⬛ PosX, PosY, PosZ
-Pos is position. These parameters will decide the position of the camera. Keep in mind they are not static values and may change based on the specific camera behaviors.
+Want to do some math? Because this is where you're going to do some maths. If you have never heard of the XYZ coordination system, then it's time to learn.
+
+[[https://user-images.githubusercontent.com/63276803/175819673-2a7b077c-4789-4029-9f29-113b6093a26e.png|width=250px]]
+
+
+Pos is position. These parameters will decide the position of the camera. Keep in mind that there are some values that are marked as grey. They are expressions and may or may not apply to the camera.
+
+### PosX
+In the pictures below, camera is `Side view`, the value are `1000` and `500`
+
+[[https://user-images.githubusercontent.com/63276803/175819904-7517c68e-9ede-476f-9465-f44bd42ed46a.png|width=433px]] 
+[[https://user-images.githubusercontent.com/63276803/175819919-60a6dcfc-0e20-4b42-b886-f34baa52b7bb.png|width=433px]] 
+
+### PosY
+In the pictures below, camera is `Basic camera view`, the value are `800` and `350`
+
+[[https://user-images.githubusercontent.com/63276803/175818893-ec2f3b56-5fee-4c71-bec3-e003c4609160.png|width=433px]] 
+[[https://user-images.githubusercontent.com/63276803/175818916-1fe57d13-bda3-4561-adfe-2546603e658a.png|width=433px]] 
+
 
 ## 🐈‍⬛ LookX, LookY, LookZ
-Pos is position. These parameters will decide the position of the camera. Keep in mind they are not static values and may change based on the specific camera behaviors.
+Want to do even more math? Because this is where you're going to do even some troublesome maths.
+
+[[https://user-images.githubusercontent.com/63276803/175820281-e710c2d4-49ea-4311-a1db-a895b17bc1bf.png|width=800px]]
+
+
+Look is "look at" position, this is where the camera will "look" at.
 
 ## 🐈‍⬛ Ignore ball tracking
 By default, the camera will try to look at the ball when it is in the air and/or has reached the programmed height. Enabling this field will disable the said behavior.
