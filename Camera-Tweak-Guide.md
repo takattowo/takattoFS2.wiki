@@ -42,7 +42,10 @@ Want to do some math? Because this is where you're going to do some maths. If yo
 [[https://user-images.githubusercontent.com/63276803/175819673-2a7b077c-4789-4029-9f29-113b6093a26e.png|width=250px]]
 
 
-Pos is position. These parameters will decide the position of the camera. Keep in mind that there are some values that are marked as grey. They are expressions and may or may not apply to the camera.
+Pos is position. These parameters will decide the position of the camera. 
+
+Keep in mind that there are some values that are marked as green. They are expressions and are not the actual values, for example:
+`Camera_Position_X = PosX + 100;` If you put PosX as `500`, then it's value will be `500 + 100 = 600`
 
 ### PosX
 In the pictures below, camera is `Side view`, the value are `1000` and `500`
