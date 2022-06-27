@@ -11,7 +11,7 @@ In the picture below, the value is `2`
 [[https://user-images.githubusercontent.com/63276803/175758317-c6719c48-5006-4822-962c-2eac7635b88a.gif|width=400px]]
 
 ## 🐈‍⬛ Look velocity
-Look velocity is camera rotation speed. It functions like **Move Velocity**. Default value is `4` 
+Look velocity is camera rotation speed. It functions like **Move velocity**. Default value is `4` 
 
 In the picture below, the value is `2`
 
