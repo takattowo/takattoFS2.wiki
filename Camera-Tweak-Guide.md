@@ -47,7 +47,7 @@ Pos is position. These parameters will decide the position of the camera.
 Look is "look at" position, this is where the camera will "look" at.
 
 Keep in mind that there are some values that are marked as green. They are expressions and are not the actual values, for example:
-`Camera_Position_X = PosX + 100;` If you put PosX as `500`, then it's value will be `500 + 100 = 600`
+`Camera_Position_X = PosX + 100`. If you put PosX as `500`, then it's value will be `500 + 100 = 600`
 
 ### Example: PosY
 In the pictures below, camera is `Basic camera view`, the value are `800` and `350`
@@ -94,9 +94,9 @@ Repeat the same for the rest. Get in the game, press F12 to test out which is be
 Want to share your camera settings with everyone? Just hit the "Export" button and now you can share it anywhere. To import, click on "Import" and enter the settings you copied.
 
 ## 🐈‍⬛ Smoother zoom in/zoom out
-Unfortunately, I cannot alter the in-game zoom-in/zoom-out of the camera when you dunk for example. However, you can make it transit in a smooth way that won't hurt your eyes and allow you to see better. All you need to do is lowering the **Look velocity** value.
+Unfortunately, I cannot alter the in-game zoom-in/zoom-out of the camera when you dunk for example. However, you can make it transit in a smooth way that won't hurt your eyes and allow you to see better. All you need to do is lowering the **Look velocity** and **Move velocity* value.
 
 
-In the pictures below, the **Look velocity** value are `6` and `2`
+In the pictures below, **Look velocity** and **Move velocity* value are `6` and `2`
 
 [[https://user-images.githubusercontent.com/63276803/175947539-35dced48-2d94-439d-8774-bf71f68c7772.gif|width=800px]] 
