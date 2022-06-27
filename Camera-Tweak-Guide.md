@@ -94,9 +94,9 @@ Repeat the same for the rest. Get in the game, press F12 to test out which is be
 Want to share your camera settings with everyone? Just hit the "Export" button and now you can share it anywhere. To import, click on "Import" and enter the settings you copied.
 
 ## 🐈‍⬛ Smoother zoom in/zoom out
-Unfortunately, I cannot alter the in-game zoom-in/zoom-out of the camera when you dunk for example. However, you can make it transit in a smooth way that won't hurt your eyes and allow you to see better. All you need to do is lowering the **Look velocity** and **Move velocity* value.
+Unfortunately, I cannot alter the in-game zoom-in/zoom-out of the camera when you dunk for example. However, you can make it transit in a smooth way that won't hurt your eyes and allow you to see better. All you need to do is lowering the **Look velocity** and **Move velocity** value.
 
 
-In the pictures below, **Look velocity** and **Move velocity* value are `6` and `2`
+In the pictures below, **Look velocity** and **Move velocity** value are `6` and `2`
 
 [[https://user-images.githubusercontent.com/63276803/175947539-35dced48-2d94-439d-8774-bf71f68c7772.gif|width=800px]] 
