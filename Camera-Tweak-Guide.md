@@ -90,5 +90,5 @@ For example, you want to find out what is the best **FOV** for **Basic camera vi
 
 Repeat the same for the rest. Get in the game, press F12 to test out which is best for you.
 
-
-
+## 🐈‍⬛ Import/Export setting
+Want to share your camera settings with everyone? Just hit the "Export" button and now you can share it anywhere. To import, click on "Import" and enter the settings you copied.
