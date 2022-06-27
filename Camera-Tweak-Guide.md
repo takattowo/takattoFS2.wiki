@@ -82,3 +82,25 @@ Unless you know how to configure it properly, do not enable this field.
 
 ## 🐈‍⬛🚫 Advanced script (not recommended)
 This field allows you to have a custom script for the camera. This is high-level programming stuff and I do not recommend you putting anything there. A single error could cause the game to be unable to load or make the game pitch black. I will write a scripting tutorial in the future.
+
+# Tips
+## 🐈‍⬛ Zero point (0,0,0),(0,0,0) 
+If you enable **Absolute value** and let everything except fov be `0`, you will see the zero point of the camera is at the center of the court, looking at the basket.
+
+[[https://user-images.githubusercontent.com/63276803/175895121-d1efc9a6-8f56-4bd2-bf31-883c18e8e8ac.png|width=700px]]
+
+## 🐈‍⬛ Value testing
+Not sure what values are correct or working best for you? Then test it out five at a time!
+
+For example, you want to find out what is the best **FOV** for **Basic camera view** (for your taste), do the followings:
+
+1. Basic camera view: set **FOV** to your `1st value`.
+
+2. High camera: Set **Override camera** to `Basic camera view`, and then set **FOV** to your `2nd value`.
+
+3. Follow camera: Set **Override camera** to `Basic camera view`, and then set **FOV** to your `3rd value`.
+
+Repeat the same for the rest. Get in the game, press F12 to test out which is best for you.
+
+
+
