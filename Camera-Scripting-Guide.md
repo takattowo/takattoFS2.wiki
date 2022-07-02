@@ -90,3 +90,4 @@ That doesn't mean you can't have dynamic value. You can do such scripts like thi
 		cameraLookAtY = 6969
 ```
 
+Keep in mind, any mistake will result in a pitch black in-game camera.
