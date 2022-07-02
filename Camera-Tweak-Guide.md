@@ -71,7 +71,7 @@ Unless you know how to configure it properly, do not enable this field.
 ## 🐈‍⬛🚫 Advanced script (not recommended)
 This field allows you to have a custom script for the camera. This is high-level programming stuff and I do not recommend you putting anything there. A single error could cause the game to be unable to load or make the game pitch black.
 
-For the tutorial, please head to this page [Camera Scripting](https://github.com/takattowo/takattoFS2/wiki/Camera-Scripting-Guide).
+For the tutorial, please head to this page [Camera Scripting Guide](https://github.com/takattowo/takattoFS2/wiki/Camera-Scripting-Guide).
 
 # Tips
 ## 🐈‍⬛ Zero point (0,0,0),(0,0,0) 
