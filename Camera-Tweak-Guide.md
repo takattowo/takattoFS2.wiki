@@ -4,21 +4,21 @@ So in context, I have made a brand new tweak called **Camera Tweak**, available 
 We will have three general settings to config: **Move velocity**, **Look at velocity** and **Replay FOV**. This setting is global and will affect all camera settings.
 
 ## 🐈‍⬛ Move velocity
-Move velocity is camera moving speed from A to B. The lower the move velocity, the smoother the camera will move. Default value is `4` 
+Move velocity is camera moving speed from A to B. The lower the move velocity, the smoother the camera will move. Default value is `4`.
 
-In the picture below, the value is `2`
+In the picture below, the value is `2`.
 
 [[https://user-images.githubusercontent.com/63276803/175758317-c6719c48-5006-4822-962c-2eac7635b88a.gif|width=400px]]
 
 ## 🐈‍⬛ Look velocity
-Look velocity is camera rotation speed. It functions like **Move velocity**. Default value is `4` 
+Look velocity is camera rotation speed. It functions like **Move velocity**. Default value is `4`.
 
 In the picture below, the value is `2`
 
 [[https://user-images.githubusercontent.com/63276803/175758750-8a79a0a2-0204-434d-8790-8f1d6ef5a4ef.gif|width=400px]]
 
 ## 🐈‍⬛ Replay FOV
-Replay FOV is field of view of highlights made during game (not FOV in a replay file). Default value is `0.5` 
+Replay FOV is field of view of highlights made during game (not FOV in a replay file). Default value is `0.5`.
 
 # Camera specific settings
 In this field, we will work with the camera parameters designed for each camera.
@@ -29,9 +29,9 @@ This function will replace one camera with another. For example, if you want the
 It is useful when you want to have multiple same cameras but each of them has different parameters for different use cases.
 
 ## 🐈‍⬛ FOV
-FOV is field of view. Basically, the bigger the field of view, the more space, superangular and distorted the image is. Default value is `0.5` 
+FOV is field of view. Basically, the bigger the field of view, the more space, superangular and distorted the image is. Default value is `0.5`.
 
-In the pictures below, the value are `0.7` and `1.5`
+In the pictures below, the value are `0.7` and `1.5`.
 
 [[https://user-images.githubusercontent.com/63276803/175765560-7932eebd-4023-4c5a-b504-1b1215c0cbda.png|width=433px]] 
 [[https://user-images.githubusercontent.com/63276803/175765583-0693c42a-476d-4515-91bf-e8b596d2e1b6.png|width=433px]]
@@ -47,10 +47,10 @@ Pos is position. These parameters will decide the position of the camera.
 Look is "look at" position, this is where the camera will "look" at.
 
 Keep in mind that there are some values that are marked as green. They are expressions and are not the actual values, for example:
-`Camera_Position_X = PosX + 100`. If you put PosX as `500`, then it's value will be `500 + 100 = 600`
+`cameraPosX = PosX + 100`. If you put PosX as `500`, then it's value will be `500 + 100 = 600`.
 
 ### Example: PosY
-In the pictures below, camera is `Basic camera view`, the value are `800` and `350`
+In the pictures below, camera is `Basic camera view`, the value are `800` and `350`.
 
 [[https://user-images.githubusercontent.com/63276803/175818893-ec2f3b56-5fee-4c71-bec3-e003c4609160.png|width=433px]] 
 [[https://user-images.githubusercontent.com/63276803/175818916-1fe57d13-bda3-4561-adfe-2546603e658a.png|width=433px]] 
@@ -69,7 +69,9 @@ This field will make all parameters become constants. This means all the propert
 Unless you know how to configure it properly, do not enable this field.
 
 ## 🐈‍⬛🚫 Advanced script (not recommended)
-This field allows you to have a custom script for the camera. This is high-level programming stuff and I do not recommend you putting anything there. A single error could cause the game to be unable to load or make the game pitch black. I will write a scripting tutorial in the future.
+This field allows you to have a custom script for the camera. This is high-level programming stuff and I do not recommend you putting anything there. A single error could cause the game to be unable to load or make the game pitch black.
+
+For the tutorial, please head to this page [Camera Scripting](https://github.com/takattowo/takattoFS2/wiki/Camera-Scripting).
 
 # Tips
 ## 🐈‍⬛ Zero point (0,0,0),(0,0,0) 
@@ -97,6 +99,6 @@ Want to share your camera settings with everyone? Just hit the "Export" button a
 Unfortunately, I cannot alter the in-game zoom-in/zoom-out of the camera when you dunk for example. However, you can make it transit in a smooth way that won't hurt your eyes and allow you to see better. All you need to do is lowering the **Look velocity** and **Move velocity** value.
 
 
-In the pictures below, **Look velocity** and **Move velocity** value are `6` and `2`
+In the pictures below, **Look velocity** and **Move velocity** value are `6` and `2`.
 
 [[https://user-images.githubusercontent.com/63276803/175947539-35dced48-2d94-439d-8774-bf71f68c7772.gif|width=800px]] 
